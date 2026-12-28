@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# Autodidact-IQ-Curriculum 🧠⚙️
 
 > **Kendi Kendine Öğrenenler İçin Yapılandırılmış, Çok Katmanlı Analitik Zeka (IQ) ve Bilişsel Optimizasyon Müfredatı**
